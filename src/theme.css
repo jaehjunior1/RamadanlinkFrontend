@@ -1,0 +1,375 @@
+
+:root {
+  --green: #1b2a46;
+  --green-dark: #101b30;
+  --green-light: #edf0f5;
+  --cream: #fbf9f4;
+  --gold: #c6a15b;
+  --text: #202c40;
+  --muted: #747d8c;
+  --border: #e9e4d9;
+
+  color: var(--text);
+  background: var(--cream);
+}
+
+/* Overall background and announcement */
+body,
+.app {
+  background: var(--cream);
+}
+
+.announcement {
+  background: #101b30;
+  color: #f8f1e3;
+}
+
+.announcement svg {
+  color: #d7b56f;
+}
+
+/* Navigation */
+.navbar {
+  background: #fbf9f4;
+  border-bottom-color: #e8e2d6;
+}
+
+.brand {
+  color: #101b30;
+}
+
+.brand-icon {
+  background: #1b2a46;
+  color: #e4c47f;
+}
+
+.brand-highlight {
+  color: #bd974e;
+}
+
+.nav-links {
+  color: #566174;
+}
+
+.nav-links > a:not(.button):hover,
+.login-link:hover {
+  color: #bd974e;
+}
+
+/* Buttons */
+.button-primary {
+  background: #1b2a46;
+  color: #fff;
+  box-shadow: 0 5px 14px #17243d20;
+}
+
+.button-primary:hover {
+  background: #101b30;
+  box-shadow: 0 8px 20px #17243d35;
+}
+
+.button-outline {
+  border-color: #c9c1b1;
+  color: #1b2a46;
+}
+
+.button-outline:hover {
+  background: #f0ede5;
+}
+
+.button-light {
+  background: #e6c986;
+  color: #101b30;
+}
+
+.button-light:hover {
+  background: #f2dfae;
+}
+
+/* Hero section */
+.eyebrow {
+  border-color: #e8dcc1;
+  background: #f6f0e3;
+  color: #98753a;
+}
+
+.eyebrow-dot {
+  background: #c6a15b;
+}
+
+.hero-content h1 {
+  color: #101b30;
+}
+
+.heading-accent,
+.section-heading h2 span,
+.center-heading h2 span,
+.about-copy h2 span,
+.final-cta h2 span {
+  color: #bd974e;
+}
+
+.hero-description {
+  color: #747d8c;
+}
+
+.trust-icon {
+  background: #edf0f5;
+  color: #1b2a46;
+}
+
+/* Hero decorative elements */
+.visual-glow {
+  background: radial-gradient(
+    circle,
+    #e9e8e1 0%,
+    #f3f0e7 53%,
+    #fbf9f4 72%
+  );
+}
+
+.visual-circle {
+  border-color: #d9d3c4;
+}
+
+.hero-quote-card {
+  background: #fffefa;
+  border-color: #e8dfcc;
+  box-shadow: 0 20px 55px #17243d16;
+}
+
+.quote-symbol {
+  color: #c6a15b;
+}
+
+.hero-quote-card p {
+  color: #17243d;
+}
+
+.hero-quote-card > span {
+  color: #8a8b8b;
+}
+
+.floating-card {
+  border-color: #ebe5d9;
+  box-shadow: 0 10px 30px #17243d14;
+}
+
+.floating-card strong {
+  color: #17243d;
+}
+
+.floating-icon {
+  background: #f6efe1;
+  color: #a47c37;
+}
+
+.avatar-stack span {
+  background: #e8eaf0;
+  color: #1b2a46;
+}
+
+.avatar-stack span:nth-child(2) {
+  background: #f1e7d2;
+}
+
+.avatar-stack span:nth-child(3) {
+  background: #1b2a46;
+  color: white;
+}
+
+.crescent-decoration,
+.star-decoration {
+  color: #c6a15b;
+}
+
+/* Impact strip */
+.impact-strip {
+  border-color: #e9e4d9;
+}
+
+.impact-item {
+  color: #1b2a46;
+}
+
+.impact-item + .impact-item {
+  border-left-color: #e9e4d9;
+}
+
+.impact-item strong {
+  color: #17243d;
+}
+
+/* Section headings */
+.section-kicker {
+  color: #a17e40;
+}
+
+.section-heading h2,
+.center-heading h2,
+.about-copy h2 {
+  color: #17243d;
+}
+
+.section-heading p,
+.center-heading p,
+.about-copy p {
+  color: #747d8c;
+}
+
+.text-link {
+  color: #1b2a46;
+}
+
+/* Opportunity cards */
+.opportunity-card {
+  border-color: #e9e4d9;
+  background: #fffefa;
+}
+
+.opportunity-card:hover {
+  box-shadow: 0 14px 35px #17243d12;
+}
+
+.opportunity-type {
+  background: #edf0f5;
+  color: #263b5b;
+}
+
+.opportunity-heart {
+  color: #b2a17d;
+}
+
+.opportunity-card h3 {
+  color: #17243d;
+}
+
+.organisation-name {
+  color: #858b96;
+}
+
+.organisation-name svg {
+  color: #b58d48;
+}
+
+.opportunity-description {
+  color: #747d8c;
+}
+
+.opportunity-details {
+  border-color: #eee9df;
+}
+
+.opportunity-details span {
+  color: #667184;
+}
+
+.opportunity-details svg {
+  color: #b28e50;
+}
+
+.opportunity-link {
+  color: #1b2a46;
+}
+
+.preview-note {
+  color: #858b96;
+}
+
+/* How it works */
+.how-section {
+  background: #f0eee8;
+}
+
+.step-card {
+  border-color: #e6e0d3;
+  background: #fffefa;
+}
+
+.step-number {
+  color: #d6cbb4;
+}
+
+.step-icon {
+  background: #edf0f5;
+  color: #1b2a46;
+}
+
+.step-card h3 {
+  color: #17243d;
+}
+
+.step-card p {
+  color: #747d8c;
+}
+
+/* About section */
+.about-mark {
+  background: radial-gradient(
+    circle at 50% 45%,
+    #344663,
+    #101b30
+  );
+  color: #e6c986;
+}
+
+.about-mark span {
+  color: #f5e8c9;
+}
+
+/* Final call to action */
+.final-cta {
+  background: #101b30;
+  color: white;
+}
+
+.final-cta .section-kicker {
+  color: #e2c27c;
+}
+
+.final-cta h2 {
+  color: #fffaf0;
+}
+
+.final-cta h2 span {
+  color: #e6c47d;
+}
+
+.final-cta p {
+  color: #c2c9d4;
+}
+
+.cta-decoration {
+  color: #d7b56f;
+}
+
+/* Footer */
+.footer {
+  background: #fbf9f4;
+}
+
+.footer-brand {
+  color: #101b30;
+}
+
+.footer p,
+.copyright {
+  color: #858b96;
+}
+
+/* Mobile navigation */
+@media (max-width: 680px) {
+  .nav-links {
+    background: #fbf9f4;
+    border-bottom-color: #e9e4d9;
+    box-shadow: 0 15px 25px #17243d12;
+  }
+
+  .mobile-menu-button {
+    color: #1b2a46;
+  }
+
+  .impact-item + .impact-item {
+    border-top-color: #e9e4d9;
+  }
+}
