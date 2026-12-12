@@ -6,6 +6,9 @@ import RegisterPage from './pages/RegisterPage'
 import DashboardPage from './pages/DashboardPage'
 import { getAuth } from './lib/auth'
 import './auth.css'
+import './volunteer.css'
+import './organisation.css'
+import './admin.css'
 
 function ProtectedRoute({ children }: { children: React.ReactNode }) {
   return getAuth() ? children : <Navigate to="/login" replace />

@@ -1,0 +1,369 @@
+
+.organisation-dashboard {
+  min-height: 100vh;
+  background: #f8f7f2;
+  color: #172d27;
+}
+
+.organisation-header {
+  min-height: 76px;
+  padding: 16px 6%;
+  background: #123b30;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.organisation-brand,
+.organisation-header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.organisation-brand {
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.organisation-brand > span > span {
+  color: #e6b957;
+}
+
+.organisation-header-right button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid #ffffff66;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.organisation-content {
+  width: min(1180px, 90%);
+  margin: auto;
+  padding: 40px 0 70px;
+}
+
+.organisation-welcome {
+  padding: 30px;
+  background: #e8eee7;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.organisation-welcome h1 {
+  margin: 12px 0;
+  font-size: clamp(25px, 4vw, 36px);
+}
+
+.organisation-welcome p,
+.org-profile-summary p {
+  color: #65736b;
+}
+
+.org-alert {
+  padding: 14px 17px;
+  margin: 18px 0;
+  border-radius: 9px;
+}
+
+.org-error {
+  background: #fce8e8;
+  color: #a12c2c;
+}
+
+.org-success {
+  background: #e1f4e8;
+  color: #176448;
+}
+
+.org-pending {
+  background: #fff4d9;
+  color: #805b00;
+}
+
+.org-profile-summary,
+.org-panel,
+.org-opportunity-card,
+.org-application-card {
+  padding: 24px;
+  background: white;
+  border: 1px solid #e6e9e3;
+  border-radius: 13px;
+  margin-top: 22px;
+}
+
+.org-profile-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.org-profile-summary strong {
+  font-size: 20px;
+}
+
+.org-profile-summary span:not(.org-status),
+.org-opportunity-card > div > span:not(.org-status) {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #64736b;
+  font-size: 13px;
+  margin: 5px 12px 5px 0;
+}
+
+.org-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.org-stats article {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e6e9e3;
+  border-radius: 12px;
+}
+
+.org-stats strong {
+  font-size: 25px;
+}
+
+.org-stats span {
+  color: #718078;
+  font-size: 13px;
+}
+
+.org-tabs {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid #dfe4dc;
+  margin: 30px 0;
+}
+
+.org-tabs button {
+  padding: 13px 4px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: #64736b;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.org-tabs button.active {
+  color: #176448;
+  border-bottom-color: #176448;
+}
+
+.org-panel h2 {
+  margin-top: 0;
+}
+
+.org-form {
+  display: grid;
+  gap: 10px;
+}
+
+.org-form label {
+  margin-top: 10px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.org-form input,
+.org-form textarea,
+.org-form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #dfe4dc;
+  border-radius: 8px;
+  background: white;
+  color: #172d27;
+  font: inherit;
+}
+
+.org-primary,
+.org-secondary,
+.org-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.org-primary {
+  border: 0;
+  background: #176448;
+  color: white;
+}
+
+.org-secondary {
+  border: 1px solid #dfe4dc;
+  background: white;
+  color: #176448;
+}
+
+.org-danger {
+  border: 0;
+  background: #fce8e8;
+  color: #a12c2c;
+}
+
+.org-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.org-form > .org-primary {
+  margin-top: 15px;
+}
+
+.org-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.org-section-heading h2 {
+  margin: 0 0 6px;
+}
+
+.org-section-heading p {
+  margin: 0;
+  color: #718078;
+}
+
+.org-opportunity-list,
+.org-application-list {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.org-opportunity-card,
+.org-application-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.org-opportunity-card h3,
+.org-application-card h3 {
+  margin: 12px 0;
+}
+
+.org-opportunity-card p,
+.org-application-card p {
+  color: #65736b;
+  line-height: 1.6;
+}
+
+.org-card-actions,
+.org-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  align-items: center;
+}
+
+.org-status {
+  display: inline-flex;
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #e8eee7;
+  color: #176448;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.org-status.pending {
+  background: #fff4d9;
+  color: #946400;
+}
+
+.org-status.rejected,
+.org-status.closed {
+  background: #fce8e8;
+  color: #a12c2c;
+}
+
+.org-status.accepted,
+.org-status.approved {
+  background: #e1f4e8;
+  color: #176448;
+}
+
+.org-empty {
+  padding: 28px;
+  background: white;
+  border-radius: 12px;
+  color: #64736b;
+  text-align: center;
+}
+
+.org-form-actions {
+  justify-content: flex-end;
+  margin-top: 15px;
+}
+
+@media (max-width: 750px) {
+  .org-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .org-opportunity-card,
+  .org-application-card {
+    flex-direction: column;
+  }
+
+  .organisation-welcome {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .organisation-content {
+    width: 92%;
+  }
+
+  .organisation-header-right > span {
+    display: none;
+  }
+
+  .org-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .org-tabs {
+    gap: 12px;
+  }
+
+  .org-tabs button {
+    font-size: 12px;
+  }
+}

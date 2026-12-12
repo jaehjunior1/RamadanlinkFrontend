@@ -1,0 +1,394 @@
+
+.volunteer-dashboard {
+  min-height: 100vh;
+  background: #f8f7f2;
+  color: #172d27;
+}
+
+.volunteer-header {
+  min-height: 76px;
+  padding: 16px 6%;
+  background: #123b30;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.volunteer-brand,
+.volunteer-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.volunteer-brand {
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.volunteer-brand > span > span {
+  color: #e6b957;
+}
+
+.volunteer-user {
+  gap: 22px;
+}
+
+.dashboard-logout,
+.refresh-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid #d5dfd8;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.dashboard-content {
+  width: min(1180px, 90%);
+  margin: 0 auto;
+  padding: 45px 0 70px;
+}
+
+.volunteer-welcome {
+  padding: 32px;
+  border-radius: 18px;
+  background: #e8eee7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.volunteer-welcome h1 {
+  margin: 12px 0;
+  font-size: clamp(25px, 4vw, 36px);
+}
+
+.volunteer-welcome p {
+  color: #52645b;
+}
+
+.volunteer-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 28px 0 38px;
+}
+
+.volunteer-stat {
+  padding: 22px;
+  background: white;
+  border: 1px solid #e6e9e3;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.volunteer-stat strong,
+.volunteer-stat span {
+  display: block;
+}
+
+.volunteer-stat strong {
+  font-size: 26px;
+}
+
+.volunteer-stat span {
+  color: #718078;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.dashboard-tabs {
+  display: flex;
+  gap: 25px;
+  border-bottom: 1px solid #dfe4dc;
+  margin-bottom: 30px;
+}
+
+.dashboard-tabs button {
+  padding: 14px 4px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: #64736b;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dashboard-tabs button.active {
+  color: #176448;
+  border-bottom-color: #176448;
+}
+
+.dashboard-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.dashboard-section-heading h2 {
+  margin: 0 0 7px;
+}
+
+.dashboard-section-heading p {
+  margin: 0;
+  color: #718078;
+}
+
+.opportunity-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 15px;
+  height: 52px;
+  background: white;
+  border: 1px solid #dfe4dc;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.opportunity-search input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font: inherit;
+}
+
+.opportunity-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.opportunity-card,
+.application-card {
+  background: white;
+  border: 1px solid #e6e9e3;
+  border-radius: 14px;
+  padding: 23px;
+}
+
+.opportunity-type {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #e8eee7;
+  color: #176448;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.opportunity-card h3 {
+  font-size: 21px;
+  margin: 15px 0 10px;
+}
+
+.opportunity-description {
+  color: #65736b;
+  line-height: 1.7;
+}
+
+.opportunity-meta {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0;
+  color: #64736b;
+  font-size: 13px;
+}
+
+.opportunity-meta span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.opportunity-apply {
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 19px;
+  background: #176448;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.opportunity-apply:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.application-list {
+  display: grid;
+  gap: 14px;
+}
+
+.application-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.application-card h3 {
+  margin: 0 0 8px;
+}
+
+.application-card p {
+  margin: 0;
+  color: #718078;
+  font-size: 13px;
+}
+
+.application-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.application-status.pending {
+  background: #fff4d9;
+  color: #946400;
+}
+
+.application-status.accepted {
+  background: #e1f4e8;
+  color: #176448;
+}
+
+.application-status.rejected {
+  background: #fce8e8;
+  color: #a12c2c;
+}
+
+.dashboard-alert {
+  padding: 13px 16px;
+  border-radius: 9px;
+  margin: 15px 0;
+}
+
+.error-alert {
+  background: #fce8e8;
+  color: #a12c2c;
+}
+
+.success-alert {
+  background: #e1f4e8;
+  color: #176448;
+}
+
+.dashboard-message {
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  color: #64736b;
+  text-align: center;
+}
+
+.application-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #0009;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.application-modal-card {
+  width: min(520px, 100%);
+  padding: 28px;
+  background: white;
+  border-radius: 16px;
+}
+
+.application-modal-card h2 {
+  margin-top: 0;
+}
+
+.application-modal-card label {
+  display: block;
+  margin: 22px 0 9px;
+  font-weight: 700;
+}
+
+.application-modal-card textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #dfe4dc;
+  border-radius: 9px;
+  font: inherit;
+  resize: vertical;
+}
+
+.application-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.cancel-application {
+  padding: 12px 17px;
+  border: 1px solid #dfe4dc;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+
+@media (max-width: 750px) {
+  .volunteer-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .opportunity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .volunteer-welcome {
+    padding: 22px;
+  }
+
+  .volunteer-user > span {
+    display: none;
+  }
+}
+
+@media (max-width: 450px) {
+  .volunteer-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .volunteer-stat {
+    padding: 14px;
+  }
+
+  .dashboard-content {
+    width: 92%;
+  }
+
+  .dashboard-tabs {
+    gap: 12px;
+  }
+
+  .dashboard-tabs button {
+    font-size: 12px;
+  }
+}
